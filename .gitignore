@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.o
+*.pt
+*.pth
+*.npz
+.DS_Store
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+runs/
+weights/

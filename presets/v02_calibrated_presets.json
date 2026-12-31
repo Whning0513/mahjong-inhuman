@@ -1,0 +1,48 @@
+{
+  "optimal": {
+    "name": "Inhuman-v0.2-Optimal",
+    "q_scale": 0.1,
+    "alpha_min": 0.45,
+    "alpha_max": 0.90,
+    "top1_logit_scale": 0.62,
+    "c_guard_gap": 0.115,
+    "delta_tie": 0.085,
+    "tie_risk_margin": 0.002,
+    "tie_prior_scale": 0.085,
+    "tau_tie": 0.065,
+    "safe_risk_abs": 0.008,
+    "safe_risk_margin": 0.002,
+    "delta_safe_q": 0.17,
+    "tau_safe": 0.35,
+    "delta_cap": 0.118,
+    "risk_cap": 0.0045,
+    "tau_cap": 0.16,
+    "sample_inside_cap": true
+  },
+  "qd_diverse": {
+    "name": "Inhuman-v0.2-QD-Diverse",
+    "q_scale": 0.1,
+    "alpha_min": 0.25,
+    "alpha_max": 0.75,
+    "top1_logit_scale": 0.62,
+    "c_guard_gap": 0.145,
+    "delta_tie": 0.105,
+    "tie_risk_margin": 0.002,
+    "tie_prior_scale": 0.13,
+    "tau_tie": 0.10,
+    "safe_risk_abs": 0.008,
+    "safe_risk_margin": 0.002,
+    "delta_safe_q": 0.19,
+    "tau_safe": 0.55,
+    "delta_cap": 0.148,
+    "risk_cap": 0.0055,
+    "tau_cap": 0.22,
+    "sample_inside_cap": true
+  },
+  "calibrated_boltzmann_T": 1.45,
+  "calibration_notes": {
+    "calib_seed": 760000,
+    "top1_logit_scale_matched": 0.62,
+    "optimal_tau_cap_locked": 0.16
+  }
+}
